@@ -1,6 +1,7 @@
 package NumberGuessingGame;
 
 	import java.util.Random;
+
 	import java.util.Scanner;
 
 	public class NumberGuessingGame {
@@ -14,13 +15,13 @@ package NumberGuessingGame;
 	        int totalWins = 0;
 	        String playAgain;
 
-	        System.out.println("WELCOME TO NUMBER GUESSING GAME!");
+	        System.out.println("****WELCOME TO GUESSING GAME****");
 
 	        do {
 
 	            round++;
 
-	            System.out.println("\nSelect Difficulty Level:");
+	            System.out.println("Select Level:");
 	            System.out.println("1. Easy");
 	            System.out.println("2. Medium");
 	            System.out.println("3. Hard");
@@ -139,7 +140,7 @@ package NumberGuessingGame;
 
 	        } while (playAgain.equalsIgnoreCase("yes"));
 
-	        System.out.println("\nThank you for playing!");
+	        System.out.println("\nThank you for playing");
 
 	        sc.close();
 	    }
